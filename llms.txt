@@ -1,0 +1,39 @@
+# Shanmugam Kugan
+
+> Digital Transformation Consultant based in Chennai, India, working on digital commerce and supply chain transformation for a Fortune 500 company. 15+ years across enterprise digital transformation, product and service design, and AI-enabled customer experience. Client and company names are withheld by design.
+
+## Current role
+- Digital Transformation Consultant, embedded with a Fortune 500 company (Digital Commerce & Supply Chain), 2024 – present
+- Digital Transformation Consultant, a global consulting firm, 2024 – present
+
+## Previous roles
+- Head of Digital Transformation & Founding Product Designer, a healthtech startup, 2022 – 2024
+- Digital Transformation Consultant & Product Designer, a global IT services firm, 2013 – 2022
+- Programmer Analyst, a global IT services firm (for a major US investment bank), 2010 – 2013
+- Co-founder, a digital agency (exited)
+
+## Focus
+- Digital commerce strategy (B2B eCommerce, customer portals, self-service)
+- Supply chain digital transformation
+- Healthcare transformation (hospital operations, transplant and registry systems, care pathways)
+- Product and service design
+- AI-enabled CX and agentic workflows
+- Analytics and governance (Power BI)
+- Executive alignment and roadmaps
+
+## Highlights
+- Scaled a startup portfolio from 3 to 36 products in about 15 months; valuation tripled
+- Led 14 healthcare transformation engagements for tertiary hospitals, transplant centres and a state government registry
+- Cut state-level organ allocation time from 8 hours to under 45 minutes
+- Launched 35+ enterprise products used by 500,000+ employees
+- Influenced $15M in new contract wins across 10+ enterprise POCs
+- 4× Stevie Awards and a Brandon Hall Group Excellence Award
+
+## Education
+- MBA, International Business, Hochschule Bremen, Germany
+- BE, Electrical & Electronics Engineering, Anna University, Chennai
+
+## Links
+- [Profile site](https://humanfirstsystems.github.io): human-readable profile
+- [GitHub](https://github.com/humanfirstsystems): GitHub profile
+- [LinkedIn](https://www.linkedin.com/in/shanmugamkugan/): professional profile
